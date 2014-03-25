@@ -19,6 +19,11 @@ Command | Action
 `g]` | List all definitions *(need tags to be generated)*
 `⌃t` or `:pop` | Pop tag stack (go up a level)
 `:tag` | "Push" tag stack (go down a level)
+`,S` | Fuzzy search all tags *(slow)*
+`,F` | Fuzzy search tags in current buffer
+`gcc` | (Un)comment current line
+`<Visual>gc` | (Un) comment selection
+`gc` `[operator]` | Operator to (un)comment blocks of text
 
 ## Git
 
