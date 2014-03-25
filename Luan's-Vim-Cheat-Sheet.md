@@ -20,6 +20,30 @@ Command | Action
 `⌃t` or `:pop` | Pop tag stack (go up a level)
 `:tag` | "Push" tag stack (go down a level)
 
+## Git
+
+Command | Action
+--------|-------
+`,gs` or `Gstatus` | Open git status window
+`,gb` or `Gblame` | Open git blame window
+`,gpl` | Git pull --rebase
+`,gps` | Git push origin head
+`,gj` | Next changed hunk in file
+`,gk` | Previous changed hunk in file
+
+### Within the git status window
+
+Command | Action
+--------|-------
+`⌃n` | Next change
+`⌃p` | Previous change
+`-` | (Un)stage change
+`cc` | Commit - opens git message editor
+`ca` | Ammend - opens git message editor with previous commit
+`D` | Show `:Gdiff` of file under cursor
+`⏎` | Open file under cursor
+
+
 ## Golang
 
 Command | Action
