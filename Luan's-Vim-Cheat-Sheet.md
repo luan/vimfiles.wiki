@@ -5,7 +5,7 @@ Command | Action
 `⏎` | Save current buffer
 `<space>` | Clear highlighted search
 `\` | Toggle NERDTree
-`\|` | Reveal current file in NERDTree
+`∣` | Reveal current file in NERDTree
 `,f` or `⌃p` | Fuzzy find file
 `,b` | Fuzzy find buffer
 `,,` | Go to last file
