@@ -6,6 +6,7 @@ Command | Action
 `<space>` | Clear highlighted search
 `\` | Toggle NERDTree
 `∣` | Reveal current file in NERDTree
+`<F6>` | Toggle PASTE mode (`set paste` or `set nopaste`)
 `,f` or `⌃p` | Fuzzy find file
 `,b` | Fuzzy find buffer
 `,,` | Go to last file
