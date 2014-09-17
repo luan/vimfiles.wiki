@@ -54,8 +54,8 @@ Command | Action
 
 Command | Action
 --------|-------
-`:Gotags` | Generate `ctags` for current project
-`:GotagsGlobal` | Generate `ctags` for all go code in `GOPATH` and `GOROOT`
+`:GoTags` | Generate `ctags` for current project
+`:GoTagsGlobal` | Generate `ctags` for all go code in `GOPATH` and `GOROOT`
 
 ## Ruby
 
