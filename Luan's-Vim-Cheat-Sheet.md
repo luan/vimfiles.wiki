@@ -26,6 +26,8 @@ Command | Action
 `gcc` | (Un)comment current line
 `<Visual>gc` | (Un) comment selection
 `gc` `[operator]` | Operator to (un)comment blocks of text
+`,Y` | Copies the current file path to the clipboard
+`,C` | Copies the current file path + line number to the clipboard
 
 ## Git
 
