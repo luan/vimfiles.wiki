@@ -17,6 +17,7 @@ Command | Action
 `:AT` | Open alternate file in a new tab
 `yf` | Copy current filepath to clipboard
 `⌃]` or `g<Left-Click>` | Go to definition *(need tags to be generated)*
+`gd` | Go to definition *(does not need tags to be generated)*
 `⌃w ]` | Open definition in horizontal split *(need tags to be generated)*
 `g]` | List all definitions *(need tags to be generated)*
 `⌃t` or `:pop` | Pop tag stack (go up a level)
