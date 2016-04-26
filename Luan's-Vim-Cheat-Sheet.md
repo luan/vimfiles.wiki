@@ -29,7 +29,7 @@ Command | Action
 `gc` `[operator]` | Operator to (un)comment blocks of text
 `,Y` | Copies the current file path to the clipboard
 `,C` | Copies the current file path + line number to the clipboard
-`,<space>` | Re-run last Vipe command *(needs [vipe](http://github.com/luan/vipe) to be running)*
+`,<space>` | Re-run last `vipe` command *(needs [vipe](http://github.com/luan/vipe) to be running)*
 
 ## Git
 
