@@ -30,6 +30,8 @@ Command | Action
 `,Y` | Copies the current file path to the clipboard
 `,C` | Copies the current file path + line number to the clipboard
 `,<space>` | Re-run last `vipe` command *(needs [vipe](http://github.com/luan/vipe) to be running)*
+`,z` | Move to the buffer on the left
+`,x` | Move to the buffer on the right
 
 ## Git
 
