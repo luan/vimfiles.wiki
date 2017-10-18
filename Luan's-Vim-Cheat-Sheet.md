@@ -32,6 +32,7 @@ Command | Action
 `,<space>` | Re-run last `vipe` command *(needs [vipe](http://github.com/luan/vipe) to be running)*
 `,z` | Move to the buffer on the left
 `,x` | Move to the buffer on the right
+`:!ctags -R` | Generate `ctags` for current project
 
 ## Git
 
@@ -61,13 +62,12 @@ Command | Action
 
 Command | Action
 --------|-------
-`:GoTags` | Generate `ctags` for current project
-`:GoTagsGlobal` | Generate `ctags` for all go code in `GOPATH` and `GOROOT`
+`,t` | Run tests using `vipe` *(needs [vipe](http://github.com/luan/vipe) to be running)*
+`,T` | Run focused tests using `vipe` *(needs [vipe](http://github.com/luan/vipe) to be running)*
 
 ## Ruby
 
 Command | Action
 --------|-------
-`:Ctags` or `:Rtags` | Generate `ctags` for current project
 `,t` | Run tests using `vipe` *(needs [vipe](http://github.com/luan/vipe) to be running)*
 `,T` | Run focused tests using `vipe` *(needs [vipe](http://github.com/luan/vipe) to be running)*
